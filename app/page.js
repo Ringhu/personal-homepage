@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { Github, Mail, Twitter, FileText } from 'lucide-react'
+import { Github, Mail, Twitter, FileText, ArrowRight } from 'lucide-react'
+import HeroCard from '@/components/HeroCard'
 
 export default function Home() {
   return (
@@ -37,6 +38,24 @@ export default function Home() {
             <Link href="/cv" className="flex items-center gap-2 rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
               <FileText className="h-4 w-4" />
               CV
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="mt-10 grid gap-6 md:grid-cols-2">
+        <HeroCard />
+        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/50">
+          <h3 className="text-xl font-semibold">Quick Links</h3>
+          <div className="mt-4 space-y-3 text-sm">
+            <Link href="/blog" className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">
+              <span>Read latest blog posts</span><ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link href="/projects" className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">
+              <span>View research projects</span><ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link href="/publications" className="flex items-center justify-between rounded-xl border border-slate-200 px-4 py-3 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800">
+              <span>See publications</span><ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>

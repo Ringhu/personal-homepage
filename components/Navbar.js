@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import ThemeToggle from '@/components/ThemeToggle'
 
 const navItems = [
   { path: '/', label: 'Home' },
@@ -20,22 +21,25 @@ export default function Navbar() {
         <Link href="/" className="font-semibold tracking-tight text-slate-900 dark:text-slate-100">
           大圣
         </Link>
-        <nav className="flex items-center gap-6 overflow-x-auto text-sm font-medium text-slate-600 dark:text-slate-400">
-          {navItems.map(({ path, label }) => {
-            const isActive = pathname === path || (path !== '/' && pathname?.startsWith(path))
-            return (
-              <Link
-                key={path}
-                href={path}
-                className={`transition-colors hover:text-slate-900 dark:hover:text-slate-100 ${
-                  isActive ? 'text-blue-600 dark:text-blue-400' : ''
-                }`}
-              >
-                {label}
-              </Link>
-            )
-          })}
-        </nav>
+        <div className="flex items-center gap-4">
+          <nav className="flex items-center gap-6 overflow-x-auto text-sm font-medium text-slate-600 dark:text-slate-400">
+            {navItems.map(({ path, label }) => {
+              const isActive = pathname === path || (path !== '/' && pathname?.startsWith(path))
+              return (
+                <Link
+                  key={path}
+                  href={path}
+                  className={`transition-colors hover:text-slate-900 dark:hover:text-slate-100 ${
+                    isActive ? 'text-blue-600 dark:text-blue-400' : ''
+                  }`}
+                >
+                  {label}
+                </Link>
+              )
+            })}
+          </nav>
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   )
