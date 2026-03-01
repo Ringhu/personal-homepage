@@ -1,0 +1,23 @@
+{
+  "name": "personal-homepage",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "contentlayer2 build",
+    "build": "next build",
+    "start": "next start",
+    "postinstall": "contentlayer2 build"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "contentlayer2": "^0.5.8",
+    "next-contentlayer2": "^0.5.8",
+    "tailwindcss": "^4"
+  }
+}

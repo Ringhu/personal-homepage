@@ -1,0 +1,31 @@
+{
+  "cacheItemsMap": {
+    "blog/hello-world.mdx": {
+      "document": {
+        "title": "Hello World",
+        "date": "2026-03-01T00:00:00.000Z",
+        "tags": [
+          "meta"
+        ],
+        "summary": "第一篇测试文章，用于验证 blog 管线。",
+        "body": {
+          "raw": "\n这是一篇测试文章。\n\n- 之后你只需要在 `content/blog/` 里新增 `.mdx` 文件就能发文章。\n",
+          "code": "var Component=(()=>{var u=Object.create;var c=Object.defineProperty;var x=Object.getOwnPropertyDescriptor;var h=Object.getOwnPropertyNames;var _=Object.getPrototypeOf,p=Object.prototype.hasOwnProperty;var f=(e,n)=>()=>(n||e((n={exports:{}}).exports,n),n.exports),g=(e,n)=>{for(var o in n)c(e,o,{get:n[o],enumerable:!0})},d=(e,n,o,l)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let r of h(n))!p.call(e,r)&&r!==o&&c(e,r,{get:()=>n[r],enumerable:!(l=x(n,r))||l.enumerable});return e};var j=(e,n,o)=>(o=e!=null?u(_(e)):{},d(n||!e||!e.__esModule?c(o,\"default\",{value:e,enumerable:!0}):o,e)),M=e=>d(c({},\"__esModule\",{value:!0}),e);var i=f((D,s)=>{s.exports=_jsx_runtime});var y={};g(y,{default:()=>m,frontmatter:()=>b});var t=j(i()),b={title:\"Hello World\",date:\"2026-03-01\",tags:[\"meta\"],summary:\"\\u7B2C\\u4E00\\u7BC7\\u6D4B\\u8BD5\\u6587\\u7AE0\\uFF0C\\u7528\\u4E8E\\u9A8C\\u8BC1 blog \\u7BA1\\u7EBF\\u3002\"};function a(e){let n={code:\"code\",li:\"li\",p:\"p\",ul:\"ul\",...e.components};return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(n.p,{children:\"\\u8FD9\\u662F\\u4E00\\u7BC7\\u6D4B\\u8BD5\\u6587\\u7AE0\\u3002\"}),`\n`,(0,t.jsxs)(n.ul,{children:[`\n`,(0,t.jsxs)(n.li,{children:[\"\\u4E4B\\u540E\\u4F60\\u53EA\\u9700\\u8981\\u5728 \",(0,t.jsx)(n.code,{children:\"content/blog/\"}),\" \\u91CC\\u65B0\\u589E \",(0,t.jsx)(n.code,{children:\".mdx\"}),\" \\u6587\\u4EF6\\u5C31\\u80FD\\u53D1\\u6587\\u7AE0\\u3002\"]}),`\n`]})]})}function m(e={}){let{wrapper:n}=e.components||{};return n?(0,t.jsx)(n,{...e,children:(0,t.jsx)(a,{...e})}):a(e)}return M(y);})();\n;return Component;"
+        },
+        "_id": "blog/hello-world.mdx",
+        "_raw": {
+          "sourceFilePath": "blog/hello-world.mdx",
+          "sourceFileName": "hello-world.mdx",
+          "sourceFileDir": "blog",
+          "contentType": "mdx",
+          "flattenedPath": "blog/hello-world"
+        },
+        "type": "Blog",
+        "slug": "hello-world"
+      },
+      "documentHash": "1772366856077",
+      "hasWarnings": false,
+      "documentTypeName": "Blog"
+    }
+  }
+}
